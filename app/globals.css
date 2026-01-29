@@ -1,26 +1,89 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f4f4f4;
+}
+
+.wrapper {
+  max-width: 380px;
+  margin: auto;
+  padding: 24px 16px;
+  background: white;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.icon-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.icon {
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 6px;
+  background: #f1f1f1;
+}
+
+.icon.active {
+  border-color: #000;
+}
+
+.icon img {
+  width: 32px;
+  height: 32px;
+}
+
+.color-picker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #000;
+  color: white;
+  border: none;
+}
+
+.secondary {
+  background: #eaeaea;
+  border: none;
+}
+
+canvas {
+  display: block;
+  margin: 20px auto;
 }
